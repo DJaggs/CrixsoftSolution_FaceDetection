@@ -1,0 +1,24 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Outputs (keep the folder, ignore generated results)
+outputs/*.jpg
+outputs/*.png
+outputs/*.mp4
+outputs/*.avi
+!outputs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
